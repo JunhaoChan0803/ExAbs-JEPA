@@ -2,7 +2,7 @@
 
 # ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models
 
-[arXiv:2612.07358](https://arxiv.org/abs/2612.07358)
+[![[arXiv]](media/arxiv-link.svg)](https://arxiv.org/abs/2612.07358)
 
 <img src="media/all_scenes.gif" width="100%" alt="Two-room, Counter-flow, and Cube episodes">
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="26" viewBox="0 0 88 26">
+  <title>[arXiv]</title>
+  <style>
+    text { fill: #b31b1b; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #ff7777; }
+    }
+  </style>
+  <text x="44" y="19" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600">[arXiv]</text>
+</svg>
